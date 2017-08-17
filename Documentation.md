@@ -1,4 +1,3 @@
-# Documentation
 This plugin will install testing data for various core components. Once the plugin is installed, it will show itself in the administrator "Sample Data" module and can be activated from there.
 
 ## How it works
